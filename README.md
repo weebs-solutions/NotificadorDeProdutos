@@ -1,4 +1,4 @@
-# RaspagemEnv
+# Notificador de Produtos
 
 Sistema de automação desenvolvido em Python para processamento e distribuição periódica de informações de produtos através de integração com APIs de mensageria.
 
